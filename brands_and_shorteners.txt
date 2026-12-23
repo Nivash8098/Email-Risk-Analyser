@@ -1,0 +1,18 @@
+# Fictional brands used in practice_emails.csv: name|official domain
+examplebank|examplebank.example
+quickpay|quickpay.example
+shopkart|shopkart.example
+greenfield|greenfield.example
+cloudbox|cloudbox.example
+trackpost|trackpost.example
+
+# Link shorteners (real services, plus the fictional lnk.example)
+bit.ly
+tinyurl.com
+t.co
+is.gd
+cutt.ly
+rb.gy
+tiny.cc
+shorturl.at
+lnk.example

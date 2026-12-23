@@ -1,0 +1,31 @@
+id,label,score,reasons
+1,Low,0,
+2,Low,0,
+3,Low,0,
+4,Low,0,
+5,Low,0,
+6,Low,0,
+7,Low,0,
+8,Low,0,
+9,Low,0,
+10,Low,0,
+11,Low,0,
+12,Low,2,Urgency or threat
+13,Low,0,
+14,Low,0,
+15,Low,0,
+16,High,8,Link imitates a brand; Sender domain imitates a brand; Urgency or threat
+17,High,14,Shortened link; Sender domain imitates a brand; Asks for secret information; Urgency or threat; Too good to be true
+18,High,9,Link to a raw IP address; Sender domain imitates a brand; Urgency or threat
+19,High,10,Link imitates a brand; Sender domain imitates a brand; Asks for secret information
+20,High,7,Risky attachment type; Asks you to enable macros
+21,High,7,Sender domain imitates a brand; Asks for secret information
+22,High,11,Link imitates a brand; Sender domain imitates a brand; Urgency or threat; Asks about payment or gift cards
+23,Medium,3,Asks about payment or gift cards
+24,High,6,Link to a raw IP address; Urgency or threat
+25,High,12,Shortened link; Sender domain imitates a brand; Asks for secret information; Urgency or threat
+26,High,6,Risky attachment type; Urgency or threat
+27,High,6,Link imitates a brand; Sender domain imitates a brand
+28,High,10,Link to a raw IP address; Asks for secret information; Too good to be true
+29,High,7,Urgency or threat; Asks about payment or gift cards; Too good to be true
+30,High,10,Link imitates a brand; Sender domain imitates a brand; Asks for secret information

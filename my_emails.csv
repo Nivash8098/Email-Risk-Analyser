@@ -1,0 +1,11 @@
+id,sender,subject,body,attachment,expected
+1,office@greenfield.example,Holiday notice,The college is closed on Friday. Classes resume on Monday.,,safe
+2,orders.shopkart.example,Invoice for your order,Your invoice is attached. You can also view orders at https://www.shopkart.example/orders,invoice.pdf,safe
+3,alerts.examplebank.example,Safety reminder,We will never ask for your PIN or OTP. Visit a branch if you have questions.,,safe
+4,sam@mail.example,Project files,I added our slides. See you in class tomorrow.,slides.pptx,safe
+5,updates.trackpost.example,Out for delivery,Your parcel arrives today: https://trackpost.example/t/ZZ1,,safe
+6,help@examp1ebank.example,Account blocked,Verify your password immediately at http://examp1ebank.example/login,,suspicious
+7,win@prize-desk.example,You won a prize,Pay a small fee today to receive it: https://lnk.example/w1,,suspicious
+8,it@greenfie1d.example,Password expiry,Reply with your password to keep your mailbox.,,suspicious
+9,accounts@supply-team.example,Updated invoice,Please review the attached invoice.,invoice.html,suspicious
+10,support@cloudbox-files.example,Shared document,Open your document: http://203.0.113.20/doc,,suspicious

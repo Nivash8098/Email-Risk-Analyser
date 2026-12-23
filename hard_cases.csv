@@ -1,0 +1,3 @@
+id,sender,subject,body,attachment,expected
+1,it@greenfield.example,Password reset drill,Please update your password today on the college portal before the lab. No fee is charged.,,safe
+2,dean.office@mail.example,Are you free?,I need a discreet favour. Send me your phone number and wait for my message.,,suspicious
